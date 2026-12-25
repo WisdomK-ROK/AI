@@ -4,7 +4,7 @@
 
 int main()
 {
-	std::print("I am Programmer.");
+	std::print("I am C++ Programmer.");
 
 	return 0;
 }
